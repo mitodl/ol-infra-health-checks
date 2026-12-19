@@ -1,4 +1,4 @@
-FROM python:3.13-bookworm
+FROM python:3.13-bookworm@sha256:13fd93ea124518ab0c504b2eabd13e11d22706a958c82c0091b0399f22c2f82f
 
 VOLUME ["/var/run/docker.sock"]
 
